@@ -8,7 +8,7 @@
 
 ### Requisitos e Documentação
 
-* [Termo de Abertura de Projeto]()
+* [Termo de Abertura de Projeto](https://github.com/EdvanOAlves/tcc-repositorio-central/wiki/TAP)
 * [Requisitos Funcionais]()
 
 ## Equipe
