@@ -4,9 +4,7 @@
 
 ### Rotina e Acompanhamento
 
-* [Sprint Planning e Daily 17/03/2026]()
-
-
+* [Sprint Planning | Daily 17/03/2026](https://github.com/EdvanOAlves/tcc-repositorio-central/wiki/Sprint-Planning-%7C-Daily-17%E2%80%9003%E2%80%902026)
 
 ### Requisitos e Documentação
 
@@ -14,7 +12,6 @@
 * [Requisitos Funcionais]()
 
 ## Equipe
-
 
 * [André Roberto](https://github.com/AndreRT77)
 * [Edvan Alves](https://github.com/EdvanOAlves)
