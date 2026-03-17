@@ -1,0 +1,42 @@
+## Planejamento de Sprint
+Data de início: 17/03/2026
+Data de entrega: 27/03/2026
+
+### Participantes
+@AndreRT77
+@EdvanOAlves
+@zNathan2303
+@Samys003
+
+
+## Demandas da Sprint
+- Termo de Abertura de Projeto
+- Documento de Requisitos Funcionais e Não Funcionais
+- Protótipo de Alta fidelidade
+
+## Planejamento do fluxo de trabalho
+### 17/03/2026
+- Configurar ambiente de organização
+- Construir primeira versão do Documento de Requisitos e TAP
+- Iniciar montagem do protótipo de alta fidelidade
+
+### 20/03/2026
+- Revisão do Documento de Requisitos e TAP
+- Continuar protótipo de alta fidelidade
+
+### 24/03/2026
+- Finalização das atividades das etapas anteriores
+- Período reservado para mitigação de riscos e imprevistos
+
+
+## Responsabilidades:
+- André Roberto: Primeira versão da TAP
+- Edvan Alves: Configurar Ambiente de Organização
+- Nathan da Silva: Versões iniciais dos documentos de Requisitos
+- Samara Rolim: Protótipo de Alta fidelidade
+
+## Resumo Daily 17/03/2026
+### André Roberto
+### Edvan Alves
+### Nathan da Silva
+### Samara Rolim
