@@ -37,6 +37,7 @@ Data de entrega: 27/03/2026
 
 ## Resumo Daily 17/03/2026
 ### André Roberto
+- Hoje no dia 17/03, ajudei na área do protótipo fazendo um style-guide, e fiz também a primeira versão da TAP, que será aprimorada com o tempo.
 ### Edvan Alves
 ### Nathan da Silva
 ### Samara Rolim
