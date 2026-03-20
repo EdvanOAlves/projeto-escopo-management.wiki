@@ -43,4 +43,6 @@ Data de entrega: 27/03/2026
 - Dei suporte ao desenvolvimento do protótipo de alta fidelidade 
 
 ### Nathan da Silva
+- Auxiliei o André no style-guide no figma, e iniciei a documentação dos requisitos funcionais.
+
 ### Samara Rolim
