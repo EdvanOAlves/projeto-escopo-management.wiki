@@ -8,7 +8,7 @@
 | 0.2 | 20/03/2026 |  André Roberto Tavares| Aprimorando e polindo a TAP | 
 
 ### Objetivo
-A plataforma visa facilitar e melhorar o processo de levantamento de requisitos, ajudando a organizar as informações do projeto e aumentar a precisão e clareza dos requisitos, assim reduzindo os erros e trazendo menos necessidade de retrabalho, além de padronizar e versionar a documentação, evitando inconsistências e conflitos, melhorar a comunicação entre a equipe e o cliente com a implementação de uma aba de comentários, assim otimizando o trabalho em equipe e trazendo mais precisão, a plataforma também visa tornar o processo inteligente implementando um agente de i.a para ajudar a formalizar o documento, a definir os requisitos, aprimorar descrições, transcrever reuniões e etc.
+A plataforma visa facilitar e melhorar o processo de levantamento de requisitos, ajudando a organizar as informações do projeto e aumentar a precisão e clareza dos requisitos, assim reduzindo os erros e reduzindo a necessidade de retrabalho, além de padronizar e versionar a documentação, evitando inconsistências e conflitos, melhorar a comunicação entre a equipe e o cliente com a implementação de uma aba de comentários, assim otimizando o trabalho em equipe e trazendo mais precisão, a plataforma também visa tornar o processo inteligente implementando um agente de i.a para ajudar a formalizar o documento, a definir os requisitos, aprimorar descrições, transcrever reuniões e etc.
 Tornando assim um processo que hoje é manual, lento e falho, em uma experiência fluída, integrada, inteligente e precisa.
 
 ### Justificativa
