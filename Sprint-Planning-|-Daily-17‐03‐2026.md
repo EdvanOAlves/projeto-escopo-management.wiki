@@ -39,5 +39,8 @@ Data de entrega: 27/03/2026
 ### André Roberto
 - Hoje no dia 17/03, ajudei na área do protótipo fazendo um style-guide, e fiz também a primeira versão da TAP, que será aprimorada com o tempo.
 ### Edvan Alves
+- Fiz a configuração do repositório central e preparei as páginas da wiki para inserção da documentação;
+- Dei suporte ao desenvolvimento do protótipo de alta fidelidade 
+
 ### Nathan da Silva
 ### Samara Rolim
