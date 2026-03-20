@@ -46,3 +46,4 @@ Data de entrega: 27/03/2026
 - Auxiliei o André no style-guide no figma, e iniciei a documentação dos requisitos funcionais.
 
 ### Samara Rolim
+- Iniciei os primeiros prototipos das páginas de cadastro.
