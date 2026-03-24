@@ -47,3 +47,15 @@ Data de entrega: 27/03/2026
 
 ### Samara Rolim
 - Iniciei os primeiros prototipos das páginas de cadastro.
+
+## Resumo Daily 20/03/2026
+### André Roberto
+
+### Edvan Alves
+- Dei continuidade ao desenvolvimento de telas do protótipo de alta fidelidade dando foco na criação de componentes
+
+### Nathan da Silva
+- 
+
+### Samara Rolim
+- 
