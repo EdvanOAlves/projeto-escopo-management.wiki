@@ -4,7 +4,7 @@
 
 ### Rotina e Acompanhamento
 
-* [Sprint Planning | Daily 17/03/2026](https://github.com/EdvanOAlves/tcc-repositorio-central/wiki/Sprint-Planning-%7C-Daily-17%E2%80%9003%E2%80%902026)
+* [Sprint 01 ‐ TAP, Prototipo, LER](https://github.com/EdvanOAlves/tcc-repositorio-central/wiki/Sprint-01-%E2%80%90-TAP,-Prototipo,-LER)
 
 ### Requisitos e Documentação
 
