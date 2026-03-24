@@ -12,14 +12,14 @@ A plataforma visa otimizar e facilitar o processo de levantamento de requisitos,
 
 ### Justificativa
 
-O levantamento de requisitos é uma das etapas mais críticas no desenvolvimento de sistemas. Atualmente, continua a ser um processo majoritariamente manual, demorado e repetitivo. Esta abordagem gera frequentemente falhas de comunicação, divergências de entendimento e a perda de informações cruciais, resultando em documentação incompleta — algo fatal para a base de qualquer projeto. A falta de padronização e de um histórico de versões claro causa inconsistências, conflitos e desorganização. Tudo isto leva a correções tardias e retrabalho, o que acaba aumentando os custos e atrasando os cronogramas. O projeto Escopo surge para resolver estes problemas com uma solução centralizada e automatizada, tornando a fase de levantamento muito mais eficiente, segura e escalável.
+O levantamento de requisitos é uma das etapas mais críticas no desenvolvimento de sistemas. Atualmente, continua a ser um processo majoritariamente manual, demorado e repetitivo. Esta abordagem gera frequentemente falhas de comunicação, divergências de entendimento e a perda de informações cruciais, resultando em documentação incompleta, algo fatal para a base de qualquer projeto. A falta de padronização e de um histórico de versões claro causa inconsistências, conflitos e desorganização. Tudo isto leva a correções tardias e retrabalho, o que acaba aumentando os custos e atrasando os cronogramas. O projeto Escopo surge para resolver estes problemas com uma solução centralizada e automatizada, tornando a fase de levantamento muito mais eficiente, segura e escalável.
 
 
 ### Prazo
 3 Meses
 
 ### Descrição do projeto
-O projeto Escopo é uma plataforma colaborativa, intuitiva e inteligente, destinada ao levantamento e documentação de requisitos de software. A ferramenta oferece funcionalidades para a gestão de projetos, permitindo organizar e separar facilmente os requisitos funcionais dos não funcionais. Conta com uma área interativa de comentários para facilitar a comunicação contínua entre a equipe técnica e o cliente, e um forte sistema de versionamento para rastrear todas as alterações no documento. O grande diferencial é o seu assistente de inteligência artificial, desenhado para ajudar na correção gramatical, garantir a formalidade dos textos e transcrever o áudio de reuniões (registrando essas transcrições em uma área separada para posterior extração de requisitos). É uma ferramenta focada em produtividade e alinhamento de expectativas.
+O projeto Escopo é uma plataforma colaborativa, intuitiva e inteligente, destinada ao levantamento e documentação de requisitos de software. A ferramenta oferece funcionalidades para a gestão de projetos, permitindo organizar e separar facilmente os requisitos funcionais dos não funcionais. Conta com uma área interativa de comentários para facilitar a comunicação contínua entre a equipe técnica e o cliente, e um forte sistema de versionamento para rastrear todas as alterações no documento. O grande diferencial é o seu assistente de inteligência artificial, desenhado para ajudar na correção gramatical, garantir a formalidade dos textos e transcrever o áudio de reuniões. É uma ferramenta focada em produtividade e alinhamento de expectativas.
 
 
 ## Principais requisitos
