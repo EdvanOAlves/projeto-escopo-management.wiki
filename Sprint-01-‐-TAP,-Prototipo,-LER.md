@@ -55,7 +55,7 @@ Data de entrega: 27/03/2026
 - Dei continuidade ao desenvolvimento de telas do protótipo de alta fidelidade dando foco na criação de componentes
 
 ### Nathan da Silva
-- 
+- Continuidade no levantamento de requisitos funcionais.
 
 ### Samara Rolim
 - Continuidade nos protótipos de alta fidelidade, agora criando as telas de configurações e planos e iniciando a tela de reuniões.
