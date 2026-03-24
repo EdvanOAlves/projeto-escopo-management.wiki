@@ -8,29 +8,26 @@
 | 0.2 | 20/03/2026 |  André Roberto Tavares| Aprimorando e polindo a TAP | 
 
 ### Objetivo
-A plataforma visa facilitar e melhorar o processo de levantamento de requisitos, ajudando a organizar as informações do projeto e aumentar a precisão e clareza dos requisitos, assim reduzindo os erros e reduzindo a necessidade de retrabalho, além de padronizar e versionar a documentação, evitando inconsistências e conflitos, melhorar a comunicação entre a equipe e o cliente com a implementação de uma aba de comentários, assim otimizando o trabalho em equipe e trazendo mais precisão, a plataforma também visa tornar o processo inteligente implementando um agente de i.a para ajudar a formalizar o documento, a definir os requisitos, aprimorar descrições, transcrever reuniões e etc.
-Tornando assim um processo que hoje é manual, lento e falho, em uma experiência fluída, integrada, inteligente e precisa.
+A plataforma visa otimizar e facilitar o processo de levantamento de requisitos, centralizando as informações do projeto para garantir maior precisão e clareza. Ao padronizar e versionar a documentação, o sistema reduz o risco de inconsistências e a necessidade de retrabalho. Além de melhorar a comunicação entre a equipe e o cliente através de uma área dedicada a comentários, a plataforma torna o processo mais inteligente com a implementação de um agente de IA. Este assistente ajudará a formalizar documentos, definir requisitos e transcrever reuniões. O objetivo é transformar um processo habitualmente manual, lento e suscetível a falhas, em uma experiência fluida, integrada, inteligente e precisa.
 
 ### Justificativa
 
-Essa ideia surge da necessidade de ferramentas que ajudem no levantamento de requisitos, uma das etapas cruciais e críticas do desenvolvimento de sistemas, que hoje em dia continua sendo em suma maioria um processo manual, o que o torna um processo demorado e desnecessariamente repetitivo, além de ter grandes problemas relacionados a comunicação, o que causa divergências de entendimento e perca de informações importantes, assim fazendo com que a documentação fique incompleta, algo fatal para um projeto, já que o levantamento é a base dele, outros problemas incluem a falta de padronização e versionamento, o que acaba ocasionando inconsistências, versões conflitantes, documentação pouco intuitiva e desorganizada, tudo isso acaba ocasionando correções tardias e retrabalho, o que eleva os custos do projeto e atrasa o cronogramas. E esses são problemas que o projeto Escopo busca resolver com uma solução que centraliza, automatiza e organize esse processo, tornando-o mais eficiente, confiável e escalável.
+O levantamento de requisitos é uma das etapas mais críticas no desenvolvimento de sistemas. Atualmente, continua a ser um processo majoritariamente manual, demorado e repetitivo. Esta abordagem gera frequentemente falhas de comunicação, divergências de entendimento e a perda de informações cruciais, resultando em documentação incompleta — algo fatal para a base de qualquer projeto. A falta de padronização e de um histórico de versões claro causa inconsistências, conflitos e desorganização. Tudo isto leva a correções tardias e retrabalho, o que acaba aumentando os custos e atrasando os cronogramas. O projeto Escopo surge para resolver estes problemas com uma solução centralizada e automatizada, tornando a fase de levantamento muito mais eficiente, segura e escalável.
 
 
 ### Prazo
 3 Meses
 
 ### Descrição do projeto
-O projeto Escopo é uma plataforma colaborativa, intuitiva, automatizada e inteligente destinada a levantamento e documentação de requisitos, oferecendo gerenciamento de projetos, padronização e organização da documentação, requisitos funcionais e não funcionais, área de comentários para comunicação entre a equipe e cliente, agente de i.a para ajudar na gramática e formalidade dos textos e transcrição de reuniões em áudio que depois serão registradas em uma área separada, e etc. (falta terminar e polir)
+O projeto Escopo é uma plataforma colaborativa, intuitiva e inteligente, destinada ao levantamento e documentação de requisitos de software. A ferramenta oferece funcionalidades para a gestão de projetos, permitindo organizar e separar facilmente os requisitos funcionais dos não funcionais. Conta com uma área interativa de comentários para facilitar a comunicação contínua entre a equipe técnica e o cliente, e um forte sistema de versionamento para rastrear todas as alterações no documento. O grande diferencial é o seu assistente de inteligência artificial, desenhado para ajudar na correção gramatical, garantir a formalidade dos textos e transcrever o áudio de reuniões (registrando essas transcrições em uma área separada para posterior extração de requisitos). É uma ferramenta focada em produtividade e alinhamento de expectativas.
 
 
 ## Principais requisitos
-* A definir
-* A definir
-* A definir
-* A definir
-* A definir
-* A definir
-
+* Sistema de escrita, leitura e classificação de requisitos (Funcionais e Não Funcionais).
+* Assistente de IA para transcrição de áudio de reuniões e apoio na redação técnica.
+* Área de comentários integrada aos documentos para feedback em tempo real do cliente.
+* Sistema de versionamento de documentos
+* Dashboard para gestão visual e visão geral do estado dos projetos.
 
 
 | Nome | Responsabilidade | Nível de autoridade |
@@ -72,9 +69,9 @@ Senai
 ### Marcos
 | Marcos | Previsão |
 | :---: | :---: |
-| Wireframe | 13/03/2025 |
-| Criação da documentação (TAP, Requisitos) | 17/03/2026 |
-| Protótipo de Alta fidelidade | 17/03/2026
+| Wireframe | 13/03/2026 |
+| Criação da documentação (TAP, Requisitos) | 24/03/2026 |
+| Protótipo de Alta fidelidade | 24/03/2026
 | Mapa Conceitual e Modelo Lógico do BD | A definir |
 | Criação do Banco de Dados | A definir|
 | Desenvolvimento do Front-end (Telas Principais) | A definir |
