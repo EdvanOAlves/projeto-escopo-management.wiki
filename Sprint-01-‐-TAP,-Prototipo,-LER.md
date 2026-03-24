@@ -58,4 +58,4 @@ Data de entrega: 27/03/2026
 - 
 
 ### Samara Rolim
-- 
+- Continuidade nos protótipos de alta fidelidade, agora criando as telas de configurações e planos e iniciando a tela de reuniões.
