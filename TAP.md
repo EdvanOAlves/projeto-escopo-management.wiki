@@ -41,7 +41,7 @@ https://docs.google.com/document/d/1YgpqtNfmlq65XDOZqISKW9IT_oboYbW7Sd-Olz5PZZI/
 
 
 
-| Nome | Responsabilidade | Nível de autoridade |
+| Nome | Responsabilidade |
 | :---: | :---: | :---: |
 | André | Mobile | 
 | Edvan | Banco de Dados, Documentação| 
@@ -115,11 +115,11 @@ Senai
 - **Orçamento: R$55.545**
 
 **Saídas:**
-- **Desenvolvimento Front-end (A definir):** R$9.600
-- **Desenvolvimento Back-end (A definir):**  R$10.500
-- **Desenvolvimento Mobile (A definir):**  R$9.600
-- **Documentação(A definir):** R$8.700
-- **Modelagem e Banco de Dados (A definir):** R$9.900 
-- **Reserva para contingência e imprevistos 15%:**  R$7.245
+- **Desenvolvimento Front-end (Samara):** R$9.600
+- **Desenvolvimento Back-end (Nathan):**  R$10.500
+- **Desenvolvimento Mobile (André):**  R$9.600
+- **Documentação(Edvan):** R$8.700
+- **Modelagem e Banco de Dados (Edvan):** R$9.900 
+- **Reserva para contingência e imprevistos:**  R$7.245 (15% do orçamento)
 
 - **Total Saídas: R$55.545**
