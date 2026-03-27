@@ -6,6 +6,7 @@
 | :---: | :---: | :---: | :---: |
 | 0.1 | 17/03/2026 |  André Roberto Tavares| Criação da primeira versão da TAP |
 | 0.2 | 20/03/2026 |  André Roberto Tavares| Aprimorando e polindo a TAP | 
+| 0.3 | 27/03/2026 |  André Roberto Tavares| Revisão e complemento|
 
 ### Objetivo
 A plataforma visa otimizar e facilitar o processo de levantamento de requisitos, centralizando as informações do projeto para garantir maior precisão e clareza. Ao padronizar e versionar a documentação, o sistema reduz o risco de inconsistências e a necessidade de retrabalho. Além de melhorar a comunicação entre a equipe e o cliente através de uma área dedicada a comentários, a plataforma torna o processo mais inteligente com a implementação de um agente de IA. Este assistente ajudará a formalizar documentos, definir requisitos e transcrever reuniões. O objetivo é transformar um processo habitualmente manual, lento e suscetível a falhas, em uma experiência fluida, integrada, inteligente e precisa.
@@ -24,18 +25,28 @@ O projeto Escopo é uma plataforma colaborativa, intuitiva e inteligente, destin
 
 ## Principais requisitos
 * Sistema de escrita, leitura e classificação de requisitos (Funcionais e Não Funcionais).
-* Assistente de IA para transcrição de áudio de reuniões e apoio na redação técnica.
+* Página que servirá como rascunhos de documentação, permitindo mover pedaços de forma dinâmica para páginas de documentação *com sugestões de correção com IA*, e adicionar comentários.
+* Link da reunião realizado em plataforma externa, permitindo adicionar links adicionais e os participantes, *além de obter a transcrição da reunião e separar em requisitos funcionais e não funcionais com IA.*
 * Área de comentários integrada aos documentos para feedback em tempo real do cliente.
 * Sistema de versionamento de documentos
 * Dashboard para gestão visual e visão geral do estado dos projetos.
 
+* Requisitos funcionais: 
+
+https://docs.google.com/document/d/1hZ7UtmppR4Gos6SaVSCrl67EO6zNeGfn22Zbd7bb3io/edit?usp=sharing
+
+& Requisitos não funcionais: 
+
+https://docs.google.com/document/d/1YgpqtNfmlq65XDOZqISKW9IT_oboYbW7Sd-Olz5PZZI/edit?usp=sharing
+
+
 
 | Nome | Responsabilidade | Nível de autoridade |
 | :---: | :---: | :---: |
-| André | A definir | A definir |
-| Edvan | A definir | A definir |
-| Nathan | A definir | A definir |
-| Samara | A definir | A definir |
+| André | Mobile | 
+| Edvan | Banco de Dados, Documentação| 
+| Nathan | Back End | 
+| Samara | Front End| 
 
 ### Gerente do Projeto:
 
@@ -59,11 +70,11 @@ Senai
 ### Premissas e Restrições
 
 **Premissas:**
-*   Será feito em {...} --
+*   Será feito em {A definir} --
 
 **Restrições:**
 *   **Tecnológica:** Nenhuma.
-*   **Orçamento:** R$18.515 ,
+*   **Orçamento:** R$55.545 ,
 *   **Prazo:** 3 meses.
 
 ### Marcos
@@ -71,7 +82,7 @@ Senai
 | :---: | :---: |
 | Wireframe | 13/03/2026 |
 | Criação da documentação (TAP, Requisitos) | 24/03/2026 |
-| Protótipo de Alta fidelidade | 24/03/2026
+| Protótipo de Alta fidelidade | 27/03/2026
 | Mapa Conceitual e Modelo Lógico do BD | A definir |
 | Criação do Banco de Dados | A definir|
 | Desenvolvimento do Front-end (Telas Principais) | A definir |
@@ -101,14 +112,14 @@ Senai
 ### Fluxo de caixa do projeto 
 
 **Entradas:**
-- **Orçamento: R$18.515**
+- **Orçamento: R$55.545**
 
 **Saídas:**
-- **Desenvolvimento Front-end (A definir):** R$3.200
-- **Desenvolvimento Back-end (A definir):**  R$3.500
-- **Desenvolvimento Mobile (A definir):**  R$3.200
-- **Documentação(A definir):** R$2.900
-- **Modelagem e Banco de Dados (A definir):** R$3.300 
-- **Reserva para contingência e imprevistos:**  R$2.415
+- **Desenvolvimento Front-end (A definir):** R$9.600
+- **Desenvolvimento Back-end (A definir):**  R$10.500
+- **Desenvolvimento Mobile (A definir):**  R$9.600
+- **Documentação(A definir):** R$8.700
+- **Modelagem e Banco de Dados (A definir):** R$9.900 
+- **Reserva para contingência e imprevistos 15%:**  R$7.245
 
-- **Total Saídas: R$18.515**
+- **Total Saídas: R$55.545**
