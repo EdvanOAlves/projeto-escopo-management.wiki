@@ -50,6 +50,7 @@ Data de entrega: 27/03/2026
 
 ## Resumo Daily 20/03/2026
 ### André Roberto
+- Aprimorei a TAP e ajudei ligeiramente no requisitos e no protótipo de alta fidelidade.
 
 ### Edvan Alves
 - Dei continuidade ao desenvolvimento de telas do protótipo de alta fidelidade dando foco na criação de componentes
@@ -62,7 +63,7 @@ Data de entrega: 27/03/2026
 
 ## Resumo Daily 24/03/2026
 ### André Roberto
--
+- Aprimorei e complementei a TAP novamente, deixando praticamente finalizado, e ajudei no protótipo de alta fidelidade.
 
 ### Edvan Alves
 - 
