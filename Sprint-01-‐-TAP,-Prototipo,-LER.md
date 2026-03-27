@@ -66,7 +66,8 @@ Data de entrega: 27/03/2026
 - Aprimorei e complementei a TAP novamente, deixando praticamente finalizado, e ajudei no protótipo de alta fidelidade.
 
 ### Edvan Alves
-- 
+- Fiz a revisão dos requisitos
+- Dei continuidade ao protótipo de alta fidelidade, focando na página de documentação e realizando ajustes em outras páginas
 
 ### Nathan da Silva
 - Finalizado levantamento de requisitos funcionais e não funcionais.
