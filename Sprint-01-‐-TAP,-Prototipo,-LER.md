@@ -72,4 +72,4 @@ Data de entrega: 27/03/2026
 - Finalizado levantamento de requisitos funcionais e não funcionais.
 
 ### Samara Rolim
-- 
+- Finalizei a tela de reuniões, agora realizando a criação da tela de registros.
