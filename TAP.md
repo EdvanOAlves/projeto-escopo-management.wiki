@@ -31,11 +31,11 @@ O projeto Escopo é uma plataforma colaborativa, intuitiva e inteligente, destin
 * Sistema de versionamento de documentos
 * Dashboard para gestão visual e visão geral do estado dos projetos.
 
-* Requisitos funcionais: 
+### Requisitos funcionais: 
 
 https://docs.google.com/document/d/1hZ7UtmppR4Gos6SaVSCrl67EO6zNeGfn22Zbd7bb3io/edit?usp=sharing
 
-* Requisitos não funcionais: 
+### Requisitos não funcionais: 
 
 https://docs.google.com/document/d/1YgpqtNfmlq65XDOZqISKW9IT_oboYbW7Sd-Olz5PZZI/edit?usp=sharing
 
