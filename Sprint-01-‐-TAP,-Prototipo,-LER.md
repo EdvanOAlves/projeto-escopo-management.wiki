@@ -87,3 +87,16 @@ Data de entrega: 27/03/2026
 
 ### Samara Rolim
 - 
+
+## Resumo Daily 31/03/2026
+### André Roberto
+- 
+
+### Edvan Alves
+-
+
+### Nathan da Silva
+- Apresentação do protótipo de alta fidelidade do figma, e conforme orientado pelos professores Leonid e Marcel, comecei a criar e aplicar estilos de textos em todas as telas desenvolvidas, para padronização e melhora visual do site em geral.
+
+### Samara Rolim
+- 
