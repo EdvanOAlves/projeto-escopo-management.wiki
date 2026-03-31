@@ -74,3 +74,16 @@ Data de entrega: 27/03/2026
 
 ### Samara Rolim
 - Finalizei a tela de reuniões, agora realizando a criação da tela de registros.
+
+## Resumo Daily 27/03/2026
+### André Roberto
+- 
+
+### Edvan Alves
+-
+
+### Nathan da Silva
+- Ajustes de design em algumas telas do figma e inicio das telas mobile.
+
+### Samara Rolim
+- 
