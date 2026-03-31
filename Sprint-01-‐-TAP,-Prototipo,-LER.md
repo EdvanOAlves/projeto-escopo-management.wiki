@@ -90,7 +90,7 @@ Data de entrega: 27/03/2026
 
 ## Resumo Daily 31/03/2026
 ### André Roberto
-- 
+-  Fiz as versões mobile das telas de: Login, Cadastro, Recuperação de Senha, Redefinição de senha, configurações, pop para deletar a conta, planos, comentários e transcrição, e alinhei a TAP com o cronograma e entregáveis.
 
 ### Edvan Alves
 -
