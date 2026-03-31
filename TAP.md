@@ -7,6 +7,7 @@
 | 0.1 | 17/03/2026 |  André Roberto Tavares| Criação da primeira versão da TAP |
 | 0.2 | 20/03/2026 |  André Roberto Tavares| Aprimorando e polindo a TAP | 
 | 0.3 | 27/03/2026 |  André Roberto Tavares| Revisão e complemento|
+| 0.4 | 31/03/2026 |  André Roberto Tavares| Alinhando com entregáveis e cronograma |
 
 ### Objetivo
 A plataforma visa otimizar e facilitar o processo de levantamento de requisitos, centralizando as informações do projeto para garantir maior precisão e clareza. Ao padronizar e versionar a documentação, o sistema reduz o risco de inconsistências e a necessidade de retrabalho. Além de melhorar a comunicação entre a equipe e o cliente através de uma área dedicada a comentários, a plataforma torna o processo mais inteligente com a implementação de um agente de IA. Este assistente ajudará a formalizar documentos, definir requisitos e transcrever reuniões. O objetivo é transformar um processo habitualmente manual, lento e suscetível a falhas, em uma experiência fluida, integrada, inteligente e precisa.
@@ -82,15 +83,21 @@ Senai
 | :---: | :---: |
 | Wireframe | 13/03/2026 |
 | Criação da documentação (TAP, Requisitos) | 24/03/2026 |
-| Protótipo de Alta fidelidade | 27/03/2026
-| Mapa Conceitual e Modelo Lógico do BD | A definir |
-| Criação do Banco de Dados | A definir|
-| Desenvolvimento do Front-end (Telas Principais) | A definir |
-| Desenvolvimento do Back-end | A definir|
-| Desenvolvimento do Mobile | A definir |
+| Protótipo de Alta fidelidade | 07/04/2026
+| Modelo Conceitual | 07/04/2026|
+| Modelo Lógico do BD  e Criação do Banco de Dados | 10/04/2026 |
+| Acompanhamento | 17/04/2026 | 
+| Desenvolvimento do Back-end | A definir |
+| Desenvolvimento do Front-end |  A definir |
+| Desenvolvimento do Mobile |  A definir |
+| Acompanhamento 2 | 08/05/2026 |
 | Integração Front-end + Back-end + BD + Mobile |  A definir |
-| Testes Funcionais e Correções | A definir |
-| Revisão Final, Documentação e Apresentação | A definir  |
+| Prévia 01 | 18/05/2026 |
+| Prévia 02 | 02/06/2026 |
+| Testes Funcionais e Correções |  A definir  |
+| Revisão Final, Documentação, Ensaios | 04/06/2026  |
+| Apresentação | 09/06/2026  |
+
 
 
 ### Riscos
@@ -101,12 +108,15 @@ Senai
 | Problemas de responsividade | Média | Média | Revisão de código, alteração|
 | Falhas de segurança | Alta | Alta | Revisão de código e testes |
 
+
 ### Entregáveis
 | Item | Componentes | Descrição |
 | :---: | :---: | :---: |
 | Documentação | TAP, Project, Milestones, Issues, Daily, Relatório de desempenho, Levantamento de requisitos, Documentação Readme.md| Documentos completos, versionados no Git |
-| Código | HTML, CSS, JavaScript, SQL, Kotlin(mobile) | Sistema funcional, modular e comentado |
-| Banco de Dados | Scripts SQL, modelo conceitual e lógico, banco modelado | MySQL com todas as tabelas, índices e relacionamentos |
+| Back End | API REST, Documentação (Swagger), Endpoints, Testes Unitários, Regras de Negócio |API funcional com todas as rotas implementadas e documentadas, validações, tratamento de erros, testes automatizados e boas práticas de arquitetura |
+| Front End | Interfaces, Componentes UI, Responsividade, Integração com API | Interfaces completas conforme protótipo, com navegação funcional, design responsivo (mobile/desktop) e integração total com o back-end |
+| Testes | Plano de teste dos requisitos funcionais, Roteiro de Testes realizados, Teste de Desempenho da API(carga) | Execução de testes funcionais e não funcionais, incluindo testes de carga na API, com documentação dos resultados e evidências |
+| Banco de Dados | Scripts SQL para: procedures, functions, views, triggers e etc. Modelo conceitual e lógico, banco modelado | MySQL com todas as tabelas, índices e relacionamentos |
 | Protótipo | Figma, protótipo de baixa e alta fidelidade | Interface visual aprovada e responsiva |
 
 ### Fluxo de caixa do projeto 
