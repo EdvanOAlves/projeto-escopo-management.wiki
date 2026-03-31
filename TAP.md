@@ -42,7 +42,7 @@ https://docs.google.com/document/d/1YgpqtNfmlq65XDOZqISKW9IT_oboYbW7Sd-Olz5PZZI/
 
 
 | Nome | Responsabilidade |
-| :---: | :---: | :---: |
+| :---: | :---: |
 | André | Mobile | 
 | Edvan | Banco de Dados, Documentação| 
 | Nathan | Back End | 
