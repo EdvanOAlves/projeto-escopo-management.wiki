@@ -8,6 +8,8 @@
 | 0.2 | 20/03/2026 |  André Roberto Tavares| Aprimorando e polindo a TAP | 
 | 0.3 | 27/03/2026 |  André Roberto Tavares| Revisão e complemento|
 | 0.4 | 31/03/2026 |  André Roberto Tavares| Alinhando com entregáveis e cronograma |
+| 0.5 | 07/04/2026 |  André Roberto Tavares| Atualizando Cronograma |
+
 
 ### Objetivo
 A plataforma visa otimizar e facilitar o processo de levantamento de requisitos, centralizando as informações do projeto para garantir maior precisão e clareza. Ao padronizar e versionar a documentação, o sistema reduz o risco de inconsistências e a necessidade de retrabalho. Além de melhorar a comunicação entre a equipe e o cliente através de uma área dedicada a comentários, a plataforma torna o processo mais inteligente com a implementação de um agente de IA. Este assistente ajudará a formalizar documentos, definir requisitos e transcrever reuniões. O objetivo é transformar um processo habitualmente manual, lento e suscetível a falhas, em uma experiência fluida, integrada, inteligente e precisa.
@@ -83,18 +85,20 @@ Senai
 | :---: | :---: |
 | Wireframe | 13/03/2026 |
 | Criação da documentação (TAP, Requisitos) | 24/03/2026 |
-| Protótipo de Alta fidelidade | 07/04/2026
+| Protótipo de Alta fidelidade | 07/04/2026 |
 | Modelo Conceitual | 07/04/2026|
 | Modelo Lógico do BD  e Criação do Banco de Dados | 10/04/2026 |
+| Pitch dos Protótipos do Figma | 10/04/2026 |
+| Roteiro de Testes | 17/04/2026 |
 | Acompanhamento | 17/04/2026 | 
-| Desenvolvimento do Back-end | A definir |
-| Desenvolvimento do Front-end |  A definir |
-| Desenvolvimento do Mobile |  A definir |
+| Desenvolvimento do Back-end | 24/04/2026 |
+| Desenvolvimento do Front-end |  24/04/2026 |
+| Desenvolvimento do Mobile | 01/05/2026 |
 | Acompanhamento 2 | 08/05/2026 |
-| Integração Front-end + Back-end + BD + Mobile |  A definir |
+| Integração Front-end + Back-end + BD + Mobile |  12/05/2026 |
+| Testes Funcionais e Correções |  15/05/2026 |
 | Prévia 01 | 18/05/2026 |
 | Prévia 02 | 02/06/2026 |
-| Testes Funcionais e Correções |  A definir  |
 | Revisão Final, Documentação, Ensaios | 04/06/2026  |
 | Apresentação | 09/06/2026  |
 
