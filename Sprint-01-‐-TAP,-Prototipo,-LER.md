@@ -100,3 +100,34 @@ Data de entrega: 27/03/2026
 
 ### Samara Rolim
 - 
+
+
+## Resumo Daily 07/04/2026
+
+### André Roberto 
+- Fiz as versões mobiles iniciais das telas: Projeto Registros, Registros e Listas de projetos
+
+### Edvan Alves
+-
+
+### Nathan da Silva
+-
+
+### Samara Rolim
+-
+
+
+
+## Resumo Daily 10/04/2026
+
+### André Roberto
+-
+
+### Edvan Alves
+-
+
+### Nathan da Silva
+-
+
+### Samara Rolim
+-
