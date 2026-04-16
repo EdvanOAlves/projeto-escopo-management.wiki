@@ -5,6 +5,7 @@
 ### Rotina e Acompanhamento
 
 * [Sprint 01 ‐ TAP, Prototipo, LER](https://github.com/EdvanOAlves/tcc-repositorio-central/wiki/Sprint-01-%E2%80%90-TAP,-Prototipo,-LER)
+* [Sprint 02 - Revisões, Modelagem do Banco](https://github.com/EdvanOAlves/tcc-repositorio-central/wiki/Sprint-02-%E2%80%90-Revis%C3%B5es,-Modelagem-Banco)
 
 ### Requisitos e Documentação
 
