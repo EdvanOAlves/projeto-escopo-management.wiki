@@ -60,7 +60,7 @@ Data de entrega: 10/04/2026
 - 
 
 
-## Resumo 03/04/2026 (Sexta feira)
+## Resumo 03/04/2026 (Sexta feira Santa)
 ### Edvan Alves
 - Ao longo da Semana dei continuidade ao desenvolvimento do protótipo, reformulei o fluxo de comentários e adições, criando uma aba de comentários que reúne tudo e simplifica o acesso (Removendo os popups)
 - Construí o modelo conceitual e o grupo se reuniu para discutirmos e consertarmos qualquer falha na arquitetura antes de dar início ao modelo lógico
