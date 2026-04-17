@@ -57,7 +57,7 @@ Data de entrega: 10/04/2026
 - Apresentação do protótipo de alta fidelidade do figma, e conforme orientado pelos professores Leonid e Marcel, comecei a criar e aplicar estilos de textos em todas as telas desenvolvidas, para padronização e melhora visual do site em geral.
 
 ### Samara Rolim
-- 
+- Finalizei as telas dos protótipos e após apresentação, realizei a modificação dos protótipos de alta fidelidade, ajustando conforme orientado na apresentação. 
 
 
 ## Resumo 03/04/2026 (Sexta feira Santa)
