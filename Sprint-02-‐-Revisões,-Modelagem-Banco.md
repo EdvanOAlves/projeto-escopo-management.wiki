@@ -65,6 +65,9 @@ Data de entrega: 10/04/2026
 - Ao longo da Semana dei continuidade ao desenvolvimento do protótipo, reformulei o fluxo de comentários e adições, criando uma aba de comentários que reúne tudo e simplifica o acesso (Removendo os popups)
 - Construí o modelo conceitual e o grupo se reuniu para discutirmos e consertarmos qualquer falha na arquitetura antes de dar início ao modelo lógico
 
+### Restante do grupo
+- Participamos na reunião junto com o Edvan no auxílio de revisão do modelo conceitual do banco de dados.
+
 ## Resumo Daily 07/04/2026 (Terça feira)
 
 ### André Roberto 
@@ -76,7 +79,9 @@ Data de entrega: 10/04/2026
 - Dei apoio ao grupo no desenvolvimento de outras telas
 
 ### Nathan da Silva
--
+- Finalização da padronização de fontes realizada no final de semana.
+- Criação dos documentos relacionadas aos roteiros de testes funcionais, usabilidade, API e banco de dados.
+- Início da estruturação do roteiro de testes funcionais.
 
 ### Samara Rolim
 - Finalizando os ajustes do desktop e iniciando a finalização das telas mobile. 
@@ -94,7 +99,7 @@ Data de entrega: 10/04/2026
 - Dei continuidade ao desenvolvimento do protótipo, fazendo a versão mobile da tela de comentários, realizando ajustes pendentes em outras telas e montando a visualização de documentos no mobile 
 
 ### Nathan da Silva
--
+- Finalizei a primeira versão do roteiro de testes funcionais.
 
 ### Samara Rolim
-- Criação dos componentes pro mobile e finalização das telas, conclusão do figma.
+- Criação dos componentes pro mobile e finalização das telas, conclusão do Figma.
