@@ -79,7 +79,7 @@ Data de entrega: 10/04/2026
 -
 
 ### Samara Rolim
--
+- Finalizando os ajustes do desktop e iniciando a finalização das telas mobile. 
 
 
 
@@ -97,4 +97,4 @@ Data de entrega: 10/04/2026
 -
 
 ### Samara Rolim
--
+- Criação dos componentes pro mobile e finalização das telas, conclusão do figma.
