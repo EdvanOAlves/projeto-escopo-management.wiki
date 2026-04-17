@@ -86,4 +86,4 @@ Data de entrega: 27/03/2026
 - Ajustes de design em algumas telas do figma e inicio das telas mobile.
 
 ### Samara Rolim
-- 
+- Continuação dos Prototipos de alta fidelidade.
