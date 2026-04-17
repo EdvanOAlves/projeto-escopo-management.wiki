@@ -17,7 +17,7 @@ Data de entrega: 24/04/2026
 
 ## Planejamento do fluxo de trabalho
 `No dia 15/04/2026 o professor João comentou com a turma que o conteúdo de Mobile foi finalizado, adicionando dois dias da semana para produção do TCC.`
-### 13/04/2026 (Terça-Feira - Conselho de Classe)
+### 14/04/2026 (Terça-Feira - Conselho de Classe)
 - Dia sem produção "oficial" por não ter aula
 
 ### 17/04/2026 (Sexta-Feira - Acompanhamento)
@@ -28,7 +28,6 @@ Data de entrega: 24/04/2026
 
 ### 20/04/2026 (Segunda-feira - Emenda de feriado)
 - Dia sem produção "oficial" por não ter aula
-
 
 ### 21/04/2026 (Terça-feira - Tiradentes)
 - Dia sem produção "oficial" por não ter aula
@@ -62,7 +61,9 @@ Dia sem produção por conta de não ter aula
 - 
 
 ### Nathan da Silva
--
+- Desenvolvi 90% do Swagger em casa na terça e quarta.
+- Separei o código do backend em um repositório a parte.
+- Configurei Express, CORS, Knex e consumo do arquivo do Swagger em uma rota no backend.
 
 ### Samara Rolim
 -
