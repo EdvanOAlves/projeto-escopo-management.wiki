@@ -64,6 +64,7 @@ Dia sem produção por conta de não ter aula
 - Desenvolvi 90% do Swagger em casa na terça e quarta.
 - Separei o código do backend em um repositório a parte.
 - Configurei Express, CORS, Knex e consumo do arquivo do Swagger em uma rota no backend.
+- Iniciei o desenvolvimento do sistema de autenticação do backend.
 
 ### Samara Rolim
 -
