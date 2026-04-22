@@ -58,7 +58,10 @@ Dia sem produção por conta de não ter aula
 - 
 
 ### Edvan Alves
-- 
+- Defini os milestones das próximas sprints com seus devidos Issues
+- Reuni o que foi produzido no repositório de entrega Tema escopo
+- Participei da reunião de acompanhamento dos professores, atualizando da situação atual do projeto
+- Dei inicio aos estudos de tecnologias para utilizar no desenvolvimento front-end
 
 ### Nathan da Silva
 - Desenvolvi 90% do Swagger em casa na terça e quarta.
@@ -78,7 +81,7 @@ Dia sem produção por conta de não ter aula
 -
 
 ### Edvan Alves
--
+- 
 
 ### Nathan da Silva
 -
