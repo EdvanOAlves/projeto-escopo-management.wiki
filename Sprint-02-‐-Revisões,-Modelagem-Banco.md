@@ -91,7 +91,7 @@ Data de entrega: 10/04/2026
 ## Resumo Daily 10/04/2026 (Sexta feira)
 
 ### André Roberto
--
+-Ajudei a finalizar as telas do figma, fazendo as versões mobile da tela de versionamento, tela de dashboard vazia e etc.
 
 ### Edvan Alves
 - Montei o vídeo Pitch e fiz ajustes no modelo lógico do banco ao longo da semana
