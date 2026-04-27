@@ -84,9 +84,21 @@ Dia sem produção por conta de não ter aula
 - 
 
 ### Nathan da Silva
--
+- Alterando forma de tratativa de erros lançados pela API.
 
 ### Samara Rolim
 -
 
 ## Resumo Daily 24/04/2026 (Sexta-feira)
+
+### André Roberto
+-
+
+### Edvan Alves
+- 
+
+### Nathan da Silva
+- Implementação de todas as rotas para a entidade usuário.
+
+### Samara Rolim
+-
