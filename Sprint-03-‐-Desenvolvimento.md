@@ -81,7 +81,7 @@ Dia sem produção por conta de não ter aula
 -
 
 ### Edvan Alves
-- 
+- Finalizei os estudos de React
 
 ### Nathan da Silva
 - Alterando forma de tratativa de erros lançados pela API.
@@ -95,7 +95,8 @@ Dia sem produção por conta de não ter aula
 -
 
 ### Edvan Alves
-- 
+- Populei as tabelas de referencia do banco de dados
+- Dei inicio ao desenvolvimento do front-end estático do site
 
 ### Nathan da Silva
 - Implementação de todas as rotas para a entidade usuário.
