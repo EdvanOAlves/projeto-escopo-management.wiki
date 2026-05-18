@@ -9,6 +9,8 @@
 | 0.3 | 27/03/2026 |  André Roberto Tavares| Revisão e complemento|
 | 0.4 | 31/03/2026 |  André Roberto Tavares| Alinhando com entregáveis e cronograma |
 | 0.5 | 07/04/2026 |  André Roberto Tavares| Atualizando Cronograma |
+| 0.6 | 18/05/2026 |  André Roberto Tavares| Atualizando para os cronogramas novos |
+
 
 
 ### Objetivo
@@ -73,7 +75,7 @@ Senai
 ### Premissas e Restrições
 
 **Premissas:**
-*   Será feito em {A definir} --
+*   O Front end será feito utilizando react e tailwind, O Banco de dados será estruturado no Mysql, Back utilizando --
 
 **Restrições:**
 *   **Tecnológica:** Nenhuma.
@@ -97,10 +99,10 @@ Senai
 | Acompanhamento 2 | 08/05/2026 |
 | Integração Front-end + Back-end + BD + Mobile |  12/05/2026 |
 | Testes Funcionais e Correções |  15/05/2026 |
-| Prévia 01 | 18/05/2026 |
+| Prévia 01 | 20/05/2026 |
 | Prévia 02 | 02/06/2026 |
 | Revisão Final, Documentação, Ensaios | 04/06/2026  |
-| Apresentação | 09/06/2026  |
+| Apresentação | 15/06/2026 e 16/06/2026  |
 
 
 
