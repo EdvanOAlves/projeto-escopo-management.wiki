@@ -10,6 +10,8 @@
 | 0.4 | 31/03/2026 |  André Roberto Tavares| Alinhando com entregáveis e cronograma |
 | 0.5 | 07/04/2026 |  André Roberto Tavares| Atualizando Cronograma |
 | 0.6 | 18/05/2026 |  André Roberto Tavares| Atualizando para os cronogramas novos |
+| 0.67| 25/05/2026 |  André Roberto Tavares| Atualizando as tecnologias |
+
 
 
 
@@ -75,7 +77,10 @@ Senai
 ### Premissas e Restrições
 
 **Premissas:**
-*   O Front end será feito utilizando react e tailwind, O Banco de dados será estruturado no Mysql, Back utilizando --
+*   O Front end será feito utilizando react e tailwind
+* O Banco de dados será estruturado no Mysql
+* Back utilizará node.js, express, Zod e Knex
+* Mobile será feito com react native, expo e native wind.
 
 **Restrições:**
 *   **Tecnológica:** Nenhuma.
