@@ -10,7 +10,7 @@
 | 0.4 | 31/03/2026 |  André Roberto Tavares| Alinhando com entregáveis e cronograma |
 | 0.5 | 07/04/2026 |  André Roberto Tavares| Atualizando Cronograma |
 | 0.6 | 18/05/2026 |  André Roberto Tavares| Atualizando para os cronogramas novos |
-| 0.67| 25/05/2026 |  André Roberto Tavares| Atualizando as tecnologias |
+| 0.7| 25/05/2026 |  André Roberto Tavares| Atualizando as tecnologias |
 
 
 
